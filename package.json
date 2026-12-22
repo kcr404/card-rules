@@ -1,0 +1,17 @@
+{
+  "name": "card-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run && npm run test:tz",
+    "test:tz": "TZ=Pacific/Kiritimati vitest run src/card-rules/expiry && TZ=Pacific/Pago_Pago vitest run src/card-rules/expiry && TZ=Asia/Kolkata vitest run src/card-rules/expiry",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
